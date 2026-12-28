@@ -1,3 +1,10 @@
+> [!IMPORTANT]
+> **This repository is archived and no longer maintained.** It gets no fixes, including security fixes.
+>
+> Gophish-NG is developed in a new repository, and you are welcome there: **<https://github.com/OppressionBreedsResistance/gophish-ng>**
+>
+> It has a new admin panel, two-factor authentication, sending through Google and Microsoft accounts, current libraries and many fixes. Moving an existing installation is described in [Upgrading](https://github.com/OppressionBreedsResistance/gophish-ng/blob/master/docs/getting-started/upgrading.md).
+
 ![gophish-ng logo](static/images/gophish-ng_logo.png)
 
 # Gophish-NG
